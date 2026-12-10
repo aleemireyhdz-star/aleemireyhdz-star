@@ -4,18 +4,18 @@
 
 [English](README.md) | Español
 
-Egresado de Ingeniería Mecatrónica de UPIITA–IPN, enfocado en sistemas embebidos y en la integración de sensores, electrónica y software.
+Ingeniero mecatrónico egresado de UPIITA–IPN, enfocado en sistemas embebidos y en la integración de sensores, electrónica y software.
 
 Mi trabajo académico incluye adquisición de señales con ESP32, integración electrónica y de alimentación, CAD, montaje de prototipos y pruebas manuales de hardware. Utilizo Python junto con el desarrollo embebido para conectar las mediciones con herramientas de software.
 
 ## Proyecto destacado
 
-### [Monitoreo de inundaciones y evaluación de riesgo geográfico en CDMX](https://github.com/aleemireyhdz-star/TT2/blob/master/README.es.md)
+### [Monitoreo de inundaciones y predicción de riesgo con ML en CDMX](https://github.com/aleemireyhdz-star/TT2/blob/master/README.es.md)
 
-Prototipo académico IoT desarrollado en equipo que conecta un sensor de nivel de agua de 4–20 mA, adquisición con ESP32, registro SD y una interfaz Flask con evaluación de riesgo geográfico.
+Prototipo académico IoT desarrollado en equipo para monitorear el nivel de agua y estimar el riesgo de inundación mediante aprendizaje automático. Combina un transmisor hidrostático de nivel de agua (4–20 mA), adquisición con ESP32 y registro SD con un modelo de regresión Random Forest y una interfaz web de alertas basada en Flask.
 
-**Mi contribución:** diseño y cálculos del soporte mecánico; integración electrónica y de alimentación; firmware inicial de adquisición, desarrollado después de forma colaborativa; montaje del prototipo y comprobaciones de hardware por etapas. El README distingue estos aportes del trabajo de backend/ML y seguidor solar de mis compañeros.
+**Mi contribución:** diseño y cálculos del soporte mecánico; integración electrónica y de alimentación; desarrollo e implementación del firmware de adquisición del sensor, con ajustes mediante pruebas y revisiones conjuntas; montaje del prototipo y comprobaciones de hardware por etapas. El README del proyecto detalla [las contribuciones de cada integrante](https://github.com/aleemireyhdz-star/TT2/blob/master/README.es.md#contribuciones-del-equipo).
 
-El repositorio incluye fotografías del prototipo, documentación bilingüe, una demostración local de software y pruebas de regresión Python/JavaScript posteriores a la defensa. El prototipo físico original se desmanteló después de presentarlo.
+El repositorio incluye fotografías del prototipo, documentación bilingüe y una demostración local del software. También documenta las mejoras de la API y las pruebas de regresión ejecutables de Python/JavaScript realizadas después de la defensa, por separado del prototipo presentado.
 
 [Proyecto y aportes](https://github.com/aleemireyhdz-star/TT2/blob/master/README.es.md#trabajo-de-ingeniería) · [Verificación de software](https://github.com/aleemireyhdz-star/TT2/blob/master/docs/api-validation.md) · [Supuestos de replicación](https://github.com/aleemireyhdz-star/TT2/blob/master/docs/replication-notes.md)
